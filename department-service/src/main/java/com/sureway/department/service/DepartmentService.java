@@ -1,6 +1,5 @@
 package com.sureway.department.service;
 
-import com.sureway.department.controller.DepartmentController;
 import com.sureway.department.entity.Department;
 import com.sureway.department.repository.DepartmentRepository;
 import org.slf4j.Logger;
@@ -11,7 +10,7 @@ import org.springframework.stereotype.Service;
 @Service
 
 public class DepartmentService {
-    private static final Logger log = LoggerFactory.getLogger(DepartmentController.class);
+    private static final Logger log = LoggerFactory.getLogger(DepartmentService.class);
 
     @Autowired
     private DepartmentRepository departmentRepository;
